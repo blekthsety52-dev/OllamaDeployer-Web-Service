@@ -1,0 +1,5 @@
+{
+  "name": "OllamaDeployer Web Service",
+  "description": "A comprehensive web service and delivery mechanism that dynamically provides self-contained, idempotent installation and deployment scripts for Ollama >= 0.6.",
+  "requestFramePermissions": []
+}
